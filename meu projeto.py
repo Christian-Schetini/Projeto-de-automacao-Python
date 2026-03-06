@@ -85,6 +85,7 @@ tabela = pandas.read_csv("produtos.csv")
 
 
 
-# TÁ PERFEITIN KKKKKKKKKKKK
+
+
 
 
